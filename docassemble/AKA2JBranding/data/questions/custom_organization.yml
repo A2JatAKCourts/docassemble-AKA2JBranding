@@ -33,7 +33,7 @@ default screen parts:
     Back
   under: ""
   footer: |
-		[:comment-dots: Feedback](${ feedback_link(user_info(), i=feedback_form, github_repo=github_repo_name, github_user=github_user) } ){:target="_blank"}
+    [:comment-dots: Feedback](${ feedback_link(user_info(), i=feedback_form, github_repo=github_repo_name, github_user=github_user) } ){:target="_blank"}
   logo: |
     <span class="title-container">
       <span class="al-logo">
