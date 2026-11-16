@@ -1,7 +1,7 @@
 ---
 comment: |
   Alaska Court Guides Action Plans -specific package
-  
+
   This package can include things like your list of courts. This package combines
   all of the common files into one package to quickly see the things you need to modify.
 #include:
@@ -15,7 +15,7 @@ objects:
   # the court database can be an Excel, CSV, or JSON data file
   - all_courts: ALCourtLoader.using(file_name="court_sample.xlsx")
   - al_logo: DAStaticFile.using(filename= "acs_logo.png")
----  
+---
 metadata:
   title: |
     Court Guides Action Plan Feedback
@@ -62,7 +62,7 @@ features:
   question help button: True
   question back button: True
   progress bar: False
-  css: 
+  css:
     - colors.css
     - collapse.css
 ---
@@ -71,17 +71,17 @@ question: |
   ${interview_short_title}: Court Guide
 subquestion: |
   Answer questions to get a personal action plan to deal with your legal problem.
-  
+
   Step 1. Answer questions that will fill help build your action plan.  
-  Step 2. Preview the action plan.  
+  Step 2. Preview the action plan.
   Step 3. Download and print your action plan.
-  
+
   Tap the {green words} on any screen for a definition or more information.
-  
+
   **Important:**
   Your action plan does not take the place of a lawyer.
   It is not advice and cannot tell you what you **should** do about your particular legal problem. It only lists things you may be able to do. Always speak with a lawyer, if you can.  See [Finding a lawyer](http://courts.alaska.gov/shc/shclawyer.htm).
-  
+
   % if chat_partners_available().help:
   Live help is currently available in this interview. Click the speech bubble
   (:comment-alt:) in the navigation bar to connect to a live advocate for help.
@@ -93,7 +93,7 @@ fields:
   # https://example.com/tos
   - To continue, you must accept our [terms of use](${interview_url(i=user_info().package + ':terms_of_use.yml')}){:target="_blank"}: acknowledged_information_use
     datatype: checkboxes
-    none of the above: False    
+    none of the above: False
     minlength: 1
     choices:
       - I accept the terms of use.: I accept
@@ -107,39 +107,39 @@ terms:
 right: |
   % if user_has_saved_answers:
   ${fa_icon("bell", color="primary", size="sm")}
-  Saved answers available!  
-  
+  Saved answers available!
+
   ${action_button_html(url_action('load_answer'), icon="folder-open", label=word("View answers"), size="sm" )}
-  % endif    
+  % endif
 ---
 template: how_to_pick_court_help_template
 content: |
   For some cases, you can choose your court.
-  % if user_role=='plaintiff':    
+  % if user_role=='plaintiff':
   How do you know which court to choose?
-  
+
   The District Court and Superior Court are all courts that can hear
   any type of case. Housing, Probate and Family and Juvenile Court are
     **specialist** courts that hear one kind of case.
   They have judges with special training as well as special 
   resources available.
-  
+
   Different courts can make different kinds of decisions. Not every court
   can give you every kind of help. For example, you can only
   ask for visitation in the Probate and Family Court. Only
   the Housing Court or Superior Court can hear discrimination
   cases.
-  
+
   Depending on where you live, different courts may be further or closer to
   your address. There are many district courts all over the state,
   but each county has only one or a few Superior Courts or specialty
   courts.
-  
+
   Choosing a court means thinking about what kind of help you need, as well
   as which court you can get transportation to on the day of your hearing.
-  
+
   Only you know the right choice.
-  
+
   % else:
   If you are responding to a case someone else filed, you may not
   get to choose your court. Select the court that is already
@@ -166,7 +166,7 @@ subquestion: |
 fields:
   - no label: trial_court_index
     code: all_courts.filter_courts(allowed_courts, column='department')
-help: 
+help:
   label: |
     How do I pick a court?
   content: |
@@ -174,4 +174,4 @@ help:
 ---
 code: |
   trial_court = all_courts.as_court('trial_court', trial_court_index)
-  trial_court.geolocate()  
+  trial_court.geolocate()
