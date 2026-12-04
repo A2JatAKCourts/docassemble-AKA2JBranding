@@ -25,8 +25,8 @@ metadata:
   exit url: |
     https://courts.alaska.gov/forms
 ---
-code: |
-  AL_ORGANIZATION_TITLE = "AKCourts Access to Justice"
+# code: |
+#   AL_ORGANIZATION_TITLE = "AKCourts Access to Justice"
 ---
 default screen parts:
   back button label: |
