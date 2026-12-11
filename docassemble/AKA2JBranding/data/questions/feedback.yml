@@ -17,7 +17,7 @@ features:
 #    short title: Feedback
 ---
 code: |
-  AL_ORGANIZATION_TITLE = "Alaska Court Guide"
+  AL_ORGANIZATION_TITLE = ""
 ---
 modules:
   - docassemble.GithubFeedbackForm.github_issue
