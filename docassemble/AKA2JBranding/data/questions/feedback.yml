@@ -10,7 +10,7 @@ include:
 ---
 features:
   css:
-    - AssemblyLine:styles.cs
+    - AssemblyLine:styles.css
 ---
 #  metadata:
 #    title: Feedback Form
