@@ -10,14 +10,14 @@ include:
 ---
 features:
   css:
-    - styles.css
+    - AssemblyLine:styles.cs
 ---
 #  metadata:
 #    title: Feedback Form
 #    short title: Feedback
 ---
 code: |
-  AL_ORGANIZATION_TITLE = ""
+  AL_ORGANIZATION_TITLE = "Alaska Court Guide"
 ---
 modules:
   - docassemble.GithubFeedbackForm.github_issue
