@@ -10,7 +10,7 @@ include:
 ---
 features:
   css:
-    - AssemblyLine:styles.css
+    - docassemble.AssemblyLine:styles.css
 ---
 #  metadata:
 #    title: Feedback Form
@@ -18,6 +18,8 @@ features:
 ---
 code: |
   AL_ORGANIZATION_TITLE = "Alaska Court Guide"
+---
+
 ---
 modules:
   - docassemble.GithubFeedbackForm.github_issue
