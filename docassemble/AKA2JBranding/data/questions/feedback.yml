@@ -12,6 +12,9 @@ include:
 #    title: Feedback Form
 #    short title: Feedback
 ---
+code: |
+  AL_ORGANIZATION_TITLE = "Alaska Courts Access to Justice"
+---
 modules:
   - docassemble.GithubFeedbackForm.github_issue
 ---
