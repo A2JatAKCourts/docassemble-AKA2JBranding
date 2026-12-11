@@ -8,12 +8,18 @@ code: |
 include: 
   - docassemble.AKA2JBranding:custom_organization.yml
 ---
+features:
+  css:
+    - docassemble.AssemblyLine:styles.css
+---
 #  metadata:
 #    title: Feedback Form
 #    short title: Feedback
 ---
 code: |
-  AL_ORGANIZATION_TITLE = "Alaska Courts Access to Justice"
+  AL_ORGANIZATION_TITLE = "Alaska Court Guide"
+---
+
 ---
 modules:
   - docassemble.GithubFeedbackForm.github_issue
