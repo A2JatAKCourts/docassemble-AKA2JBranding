@@ -24,9 +24,9 @@ id: save resume email address
 comment: |
   If we end up offering sms "Enter an email address or phone number that is safe for you to get a link to continue this interview."" 
 question: |
-  Save and resume later
+  Save and finish later
 subquestion: |
-  Enter an email address that is safe for you to get a link to continue this interview.
+   Enter a safe email address. The Form-Builder will send you a link to return to the question you were answering when you left.
 fields:
   #- Send my link by: resume_delivery_methods
   #  datatype: checkboxes
