@@ -1,3 +1,5 @@
+comment: |
+  GitHub issues ProtectiveOrderPetition #294 and Branding #62
 # Save and resume later — email-first implementation.
 # Include from the main interview with:
 # include:
@@ -87,14 +89,14 @@ content: |
 id: save resume confirmation
 event: save_resume_confirmation
 question: |
-  Save and resume later
+  Save and finish later
 subquestion: |
   % if save_resume_email_sent:
   We sent a link to **${ save_resume_email_address }**.
     
-  You can use the link to return to your interview later.
+  You can use the link to return to the Form-Builder later and begin where you left off.
   % else:
-  We couldn't send your resume link.
+  We could not send your Save and finish later link.
 
   Try checking the email address you entered.
  
