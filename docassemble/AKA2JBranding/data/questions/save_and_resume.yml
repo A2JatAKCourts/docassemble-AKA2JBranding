@@ -1,5 +1,5 @@
 comment: |
-  GitHub issues ProtectiveOrderPetition #294 and Branding #62
+  GitHub issues ProtectiveOrderPetition #294 and Branding #62 ProtectiveOrderPetition #295
 # Save and resume later — email-first implementation.
 # Include from the main interview with:
 # include:
@@ -80,11 +80,11 @@ subject: |
 content: |
   You can return to your interview using this link:
 
-  [Return to your interview](${ save_resume_return_url })
+  [Return to the Form-Builder](${ save_resume_return_url })
 
-  Keep this link private. Anyone with the link may be able to open
-  your interview. The link can be used again while the interview
-  session remains available.
+  As you continue in the Form-Builder, the link will keep track of your progress. So you can use this link in the future and it will bring you back to the last question you answered.
+
+  Keep this link private. Anyone with the link may be able to open your interview.
 ---
 id: save resume confirmation
 event: save_resume_confirmation
