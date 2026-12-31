@@ -113,14 +113,15 @@ fields:
       is: other
   - label: |
       **What would you like to tell us?**
-    field: other_feedback   
+    field: other_feedback
     datatype: area
 ---
 id: other thoughts
 question: |
   Tell us your thoughts
 decoration: opinion
-This page opened in a new tab so you do not lose your place. 
+subquestion: |
+  This page opened in a new tab so you do not lose your place.
 fields:
   - How helpful was this Court Guide?: how_helpful
     datatype: radio
@@ -129,8 +130,8 @@ fields:
       - A little helpful
       - Not helpful at all
     required: False
-      
-      
+
+
   - What is the best way to describe you?: user_type
     datatype: radio
     choices:
@@ -146,7 +147,7 @@ fields:
       is: other
   - label: |
       **What do you want to tell us?**
-    field: other_feedback   
+    field: other_feedback
     datatype: area
 ---
 id: exit
@@ -155,7 +156,7 @@ question: |
   How to get more help
 subquestion: |
   We are sorry that we couldn't do more to help you.
-  
+
   If you need more help, find [your local
   legal aid provider](https://www.lsc.gov/what-legal-aid/find-legal-aid) 
 buttons:
@@ -168,10 +169,10 @@ question: |
   Thank you for your feedback
 subquestion: |
   Thank you for letting us know how we are doing.
-  
+
   % if user_logged_in():
   % if defined('issue_url'):
-  If you would like to track this issue, you can [follow 
+  If you would like to track this issue, you can [follow
   it](${issue_url}) on GitHub.
   % endif
   % endif
@@ -185,7 +186,7 @@ subject: |
   ${ question_id } :
   % endif
   User: other feedback
-content: | 
+content: |
   ## How helpful was this form?
   Choices are "very helpful", "somewhat helpful", "not helpful at all".
   % if defined("how_helpful"):
@@ -195,14 +196,14 @@ content: |
    % if defined("user_type"):
   ${ user_type }
   % endif
-  
-  ## User feedback:  
+
+  ## User feedback:
   > ${ other_feedback }
-  
+
   % if question_id:
   Question id: `${ question_id }`
   % endif
-  
+
   % if variable:
   Variable being sought: `${ variable }`
-  % endif  
+  % endif
