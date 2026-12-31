@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "docassemble.AKA2JBranding"
-version = "26.12.29"
+version = "26.12.30"
 description = "Package to customize Alaska jurisdiction's needs"
 readme = "README.md"
 authors = [
