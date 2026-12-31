@@ -120,11 +120,9 @@ id: other thoughts
 question: |
   Tell us your thoughts
 decoration: opinion
-subquestion: |
-  Do not include private information about your case. The information you
-  type on this form will be visible on a public website.
+This page opened in a new tab so you do not lose your place. 
 fields:
-  - How helpful was this Guided Assistant?: how_helpful
+  - How helpful was this Court Guide?: how_helpful
     datatype: radio
     choices:
       - Very helpful
